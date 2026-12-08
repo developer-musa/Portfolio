@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Musa Khan - Personal Portfolio & Web Developer">
+    <title>Musa Khan | Web Developer Portfolio</title>
+    
+    <!-- Google Fonts: Inter & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- External CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= NAVIGATION BAR ================= -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <!-- Brand Logo / Name on Left -->
+            <a href="#home" class="nav-logo">
+                Musa <span>Khan</span>
+            </a>
+
+            <!-- Navigation Links on Right -->
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Mobile Menu Close Button -->
+                <button class="nav-close" id="nav-close" aria-label="Close Navigation Menu">
+                    &times;
+                </button>
+            </div>
+
+            <!-- Navigation Actions (Theme Toggle & Mobile Menu) -->
+            <div class="nav-actions">
+                <!-- Dark / Light Mode Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Switch to Light mode" title="Switch to Light mode">
+                    <!-- Sun Icon (Shown in Dark Mode) -->
+                    <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <!-- Moon Icon (Shown in Light Mode) -->
+                    <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Hamburger Button for Mobile Screens -->
+                <button class="nav-toggle" id="nav-toggle" aria-label="Open Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="main">
+        <!-- ================= HERO SECTION ================= -->
+        <section class="hero section" id="home">
+            <div class="hero-container container">
+                
+                <!-- Left Side: Hero Text & Information -->
+                <div class="hero-data">
+                    <span class="hero-greeting">Hello, I'm</span>
+                    <h1 class="hero-title">
+                        Musa <span class="highlight">Khan</span>
+                    </h1>
+                    <h2 class="hero-subtitle">Web Developer</h2>
+                    <p class="hero-description">
+                        I create clean, modern, and responsive web applications with a focus on simple design and great user experience. Welcome to my personal portfolio website!
+                    </p>
+
+                    <!-- Action Buttons -->
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                    </div>
+                </div>
+
+                <!-- Right Side: Profile Image Placeholder / Visual -->
+                <div class="hero-visual">
+                    <div class="hero-image-card">
+                        <!-- Profile Image from images folder with graceful fallback -->
+                        <img 
+                            src="images/Screenshot_20251109-204608.jpg" 
+                            alt="Musa Khan - Web Developer" 
+                            class="hero-img" 
+                            id="hero-img"
+                            onerror="this.style.display='none'; document.getElementById('hero-placeholder').style.display='flex';"
+                        >
+                        <!-- Fallback Placeholder Card if image is missing -->
+                        <div id="hero-placeholder" class="hero-placeholder" style="display: none;">
+                            <span class="placeholder-icon">👨‍💻</span>
+                            <span class="placeholder-name">Musa Khan</span>
+                            <span class="placeholder-tag">Web Developer</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= ABOUT SECTION ================= -->
+        <section class="about section" id="about">
+            <div class="container">
+                
+                <!-- Section Header -->
+                <div class="section-title-wrap">
+                    <span class="section-subtitle">Get to know me</span>
+                    <h2 class="section-title">About Me</h2>
+                </div>
+
+                <!-- About Grid Content -->
+                <div class="about-container">
+                    
+                    <!-- Left Side: About Image -->
+                    <div class="about-visual">
+                        <div class="about-image-card">
+                            <img 
+                                src="images/Screenshot_20251109-204608.jpg" 
+                                alt="Musa Khan - About Me" 
+                                class="about-img"
+                                onerror="this.style.display='none'; document.getElementById('about-placeholder').style.display='flex';"
+                            >
+                            <!-- Fallback placeholder if image is missing -->
+                            <div id="about-placeholder" class="about-placeholder" style="display: none;">
+                                <span class="about-placeholder-icon">🚀</span>
+                                <span class="about-placeholder-text">Musa Khan</span>
+                                <span class="about-placeholder-tag">Web Developer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: About Content -->
+                    <div class="about-data">
+                        <p class="about-description">
+                            I am Musa Khan, a passionate Web Developer who enjoys creating modern, responsive, and user-friendly websites. I am continuously improving my skills in web development and building practical projects to gain experience.
+                        </p>
+                        <p class="about-description">
+                            My core interests revolve around modern Web Development and Frontend Development, alongside expanding my backend capabilities with PHP and MySQL. I love exploring and learning new technologies to build efficient and elegant digital solutions.
+                        </p>
+
+                        <!-- Key Interests Badges -->
+                        <div class="about-interests">
+                            <span class="interest-badge">🌐 Web Development</span>
+                            <span class="interest-badge">💻 Frontend Development</span>
+                            <span class="interest-badge">⚡ PHP &amp; MySQL</span>
+                            <span class="interest-badge">🚀 Learning New Tech</span>
+                        </div>
+
+                        <!-- Action Button -->
+                        <div class="about-buttons">
+                            <a href="cv/Musa-Khan-CV.pdf" class="btn btn-primary" id="download-cv" download="Musa-Khan-CV.pdf" target="_blank" rel="noopener noreferrer">
+                                <span>Download CV</span>
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= SKILLS SECTION ================= -->
+        <section class="skills section" id="skills">
+            <div class="container">
+                
+                <!-- Section Header -->
+                <div class="section-title-wrap">
+                    <span class="section-subtitle">Technologies I work with</span>
+                    <h2 class="section-title">My Skills</h2>
+                </div>
+
+                <!-- Skills Cards Grid -->
+                <div class="skills-container">
+                    
+                    <!-- 1. HTML5 -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>🌐</span>
+                            </div>
+                            <h3 class="skill-name">HTML5</h3>
+                        </div>
+                        <p class="skill-desc">Building clean, semantic, and accessible webpage structures.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="90%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 2. CSS3 -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>🎨</span>
+                            </div>
+                            <h3 class="skill-name">CSS3</h3>
+                        </div>
+                        <p class="skill-desc">Crafting modern layouts, flexbox, grid, and engaging styling.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 3. JavaScript -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>⚡</span>
+                            </div>
+                            <h3 class="skill-name">JavaScript</h3>
+                        </div>
+                        <p class="skill-desc">Adding interactivity, DOM manipulation, and dynamic user experiences.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 4. PHP -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>🐘</span>
+                            </div>
+                            <h3 class="skill-name">PHP</h3>
+                        </div>
+                        <p class="skill-desc">Server-side scripting, form processing, and backend application logic.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="80%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 5. MySQL -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>🗄️</span>
+                            </div>
+                            <h3 class="skill-name">MySQL</h3>
+                        </div>
+                        <p class="skill-desc">Database design, relational tables, and efficient SQL queries.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">75%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="75%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 6. React -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>⚛️</span>
+                            </div>
+                            <h3 class="skill-name">React</h3>
+                        </div>
+                        <p class="skill-desc">Building modern component-based single page user interfaces.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">65%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="65%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 7. Git & GitHub -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>🐙</span>
+                            </div>
+                            <h3 class="skill-name">Git &amp; GitHub</h3>
+                        </div>
+                        <p class="skill-desc">Version control, repository management, and code tracking.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">70%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="70%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 8. Responsive Web Design -->
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrap">
+                                <span>📱</span>
+                            </div>
+                            <h3 class="skill-name">Responsive Web Design</h3>
+                        </div>
+                        <p class="skill-desc">Ensuring smooth and adaptive layouts across all screen sizes.</p>
+                        <div class="skill-progress-wrap">
+                            <div class="skill-progress-info">
+                                <span class="skill-progress-label">Proficiency</span>
+                                <span class="skill-progress-percent">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" data-progress="85%"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ================= PROJECTS SECTION ================= -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                
+                <!-- Section Header -->
+                <div class="section-title-wrap">
+                    <span class="section-subtitle">Real software built &amp; deployed</span>
+                    <h2 class="section-title">My Projects</h2>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-container">
+                    
+                    <!-- 1. School Management System -->
+                    <article class="project-card" data-project="school">
+                        <div class="project-img-box">
+                            <img 
+                                src="images/school-management.png" 
+                                alt="School Management System dashboard preview" 
+                                class="project-img"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="project-img-placeholder" style="display: none;">
+                                <span class="placeholder-icon">🏫</span>
+                                <span class="placeholder-text">School Management System</span>
+                            </div>
+                            <span class="project-status-badge status-public">On GitHub</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            <h3 class="project-title">School Management System</h3>
+                            <p class="project-description">
+                                Full-featured school administration system for managing students, faculty, daily attendance, fee billing, exams, results, and class timetables.
+                            </p>
+                            <ul class="project-features">
+                                <li>Student &amp; Teacher Management</li>
+                                <li>Attendance &amp; Timetable</li>
+                                <li>Fee Management</li>
+                                <li>Exams &amp; Results</li>
+                            </ul>
+                            <div class="project-buttons">
+                                <button type="button" class="btn btn-sm btn-primary project-view-btn" data-project="school">View Project</button>
+                                <button type="button" class="btn btn-sm btn-secondary project-private-btn" data-project="school" title="Repository not publicly available yet">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    <span>Not Public Yet</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 2. Store Inventory Management System -->
+                    <article class="project-card" data-project="store-inventory">
+                        <div class="project-img-box">
+                            <img 
+                                src="images/store-inventory.png" 
+                                alt="Store Inventory Management System interface preview" 
+                                class="project-img"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="project-img-placeholder" style="display: none;">
+                                <span class="placeholder-icon">📦</span>
+                                <span class="placeholder-text">Store Inventory System</span>
+                            </div>
+                            <span class="project-status-badge status-public">On GitHub</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Bootstrap 5</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                            <h3 class="project-title">Store Inventory Management System</h3>
+                            <p class="project-description">
+                                Complete retail inventory and POS solution with barcode product management, sales billing, live stock tracking, and customer/supplier ledgers.
+                            </p>
+                            <ul class="project-features">
+                                <li>Product &amp; Stock Management</li>
+                                <li>Sales &amp; Billing</li>
+                                <li>Inventory Tracking</li>
+                                <li>Customer &amp; Supplier Records</li>
+                            </ul>
+                            <div class="project-buttons">
+                                <button type="button" class="btn btn-sm btn-primary project-view-btn" data-project="store-inventory">View Project</button>
+                                <button type="button" class="btn btn-sm btn-secondary project-private-btn" data-project="store-inventory" title="Repository not publicly available yet">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    <span>Not Public Yet</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 3. Hostel Management System -->
+                    <article class="project-card" data-project="hostel">
+                        <div class="project-img-box">
+                            <img 
+                                src="images/hostel-management.png" 
+                                alt="Hostel Management System dashboard preview" 
+                                class="project-img"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="project-img-placeholder" style="display: none;">
+                                <span class="placeholder-icon">🏢</span>
+                                <span class="placeholder-text">Hostel Management System</span>
+                            </div>
+                            <span class="project-status-badge status-public">On GitHub</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">HTML5</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                            <h3 class="project-title">Hostel Management System</h3>
+                            <p class="project-description">
+                                Streamlined hostel management application to assign rooms, manage student residency, track monthly hostel fees, and maintain payment records.
+                            </p>
+                            <ul class="project-features">
+                                <li>Student &amp; Room Management</li>
+                                <li>Hostel Fee Management</li>
+                                <li>Payments &amp; Records</li>
+                            </ul>
+                            <div class="project-buttons">
+                                <button type="button" class="btn btn-sm btn-primary project-view-btn" data-project="hostel">View Project</button>
+                                <button type="button" class="btn btn-sm btn-secondary project-private-btn" data-project="hostel" title="Repository not publicly available yet">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    <span>Not Public Yet</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 4. Expense Tracker -->
+                    <article class="project-card" data-project="expense-tracker">
+                        <div class="project-img-box">
+                            <img 
+                                src="images/expense-tracker.png" 
+                                alt="Expense Tracker monthly financial report preview" 
+                                class="project-img"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="project-img-placeholder" style="display: none;">
+                                <span class="placeholder-icon">💰</span>
+                                <span class="placeholder-text">Expense Tracker</span>
+                            </div>
+                            <span class="project-status-badge status-public">On GitHub</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Bootstrap 5</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Dompdf</span>
+                            </div>
+                            <h3 class="project-title">Expense Tracker</h3>
+                            <p class="project-description">
+                                Personal and business finance tracker for managing income and daily expenses in PKR, viewing monthly summaries, and exporting PDF/CSV financial reports.
+                            </p>
+                            <ul class="project-features">
+                                <li>Income &amp; Expense Management</li>
+                                <li>Daily Expense Tracking</li>
+                                <li>Financial Reports</li>
+                            </ul>
+                            <div class="project-buttons">
+                                <button type="button" class="btn btn-sm btn-primary project-view-btn" data-project="expense-tracker">View Project</button>
+                                <a href="https://github.com/developer-musa/expance-tracker" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 5. Kata Book — Mobile App -->
+                    <article class="project-card" data-project="kata-book">
+                        <div class="project-img-box">
+                            <img 
+                                src="images/kata-book.png" 
+                                alt="Kata Book mobile application screens preview" 
+                                class="project-img"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="project-img-placeholder" style="display: none;">
+                                <span class="placeholder-icon">📱</span>
+                                <span class="placeholder-text">Kata Book — Mobile App</span>
+                            </div>
+                            <span class="project-status-badge status-public">Private</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">Flutter</span>
+                                <span class="tag">Dart</span>
+                                <span class="tag">Material Design</span>
+                            </div>
+                            <h3 class="project-title">Kata Book — Mobile App</h3>
+                            <p class="project-description">
+                                Bilingual (English &amp; Urdu) digital credit ledger app built for shopkeepers to record customer purchases, track dues, and log payments on mobile.
+                            </p>
+                            <ul class="project-features">
+                                <li>Customer Credit &amp; Due Management</li>
+                                <li>Customer Ledger</li>
+                                <li>Payment Records</li>
+                                <li>Mobile-Friendly Interface</li>
+                            </ul>
+                            <div class="project-buttons">
+                                <button type="button" class="btn btn-sm btn-primary project-view-btn" data-project="kata-book">View Project</button>
+                                <button type="button" class="btn btn-sm btn-secondary project-private-btn" data-project="kata-book" title="Repository not publicly available yet">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    <span>Not Public Yet</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- 6. Wholesale Management System -->
+                    <article class="project-card" data-project="wholesale">
+                        <div class="project-img-box">
+                            <img 
+                                src="images/wholesale-management.png" 
+                                alt="Wholesale Management System dashboard preview" 
+                                class="project-img"
+                                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+                            >
+                            <div class="project-img-placeholder" style="display: none;">
+                                <span class="placeholder-icon">🏪</span>
+                                <span class="placeholder-text">Wholesale Management System</span>
+                            </div>
+                            <span class="project-status-badge status-public">On GitHub</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="tag">PHP</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Bootstrap 5</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">CSS3</span>
+                            </div>
+                            <h3 class="project-title">Wholesale Management System</h3>
+                            <p class="project-description">
+                                End-to-end wholesale business management system featuring bulk sales billing, customer khata accounts, supplier tracking, and purchase/payment logs.
+                            </p>
+                            <ul class="project-features">
+                                <li>Wholesale Sales</li>
+                                <li>Customer Khata</li>
+                                <li>Supplier Management</li>
+                                <li>Purchase &amp; Payment Records</li>
+                            </ul>
+                            <div class="project-buttons">
+                                <button type="button" class="btn btn-sm btn-primary project-view-btn" data-project="wholesale">View Project</button>
+                                <button type="button" class="btn btn-sm btn-secondary project-private-btn" data-project="wholesale" title="Repository not publicly available yet">
+                                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                                    <span>Not Public Yet</span>
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+        <!-- ================= CONTACT SECTION ================= -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                
+                <!-- Section Header -->
+                <div class="section-title-wrap">
+                    <span class="section-subtitle">Let's connect</span>
+                    <h2 class="section-title">Contact Me</h2>
+                </div>
+
+                <div class="contact-container">
+                    
+                    <!-- Left Side: Contact Cards / Info -->
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Talk to me</h3>
+                        
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📞</div>
+                            <h4 class="contact-card-title">Musa Khan — Phone &amp; WhatsApp</h4>
+                            <a href="tel:+923465340082" class="contact-card-data contact-phone-link">03465340082</a>
+                            <div class="contact-card-actions">
+                                <a href="tel:+923465340082" class="btn btn-sm btn-secondary">
+                                    <span>Call Now</span>
+                                </a>
+                                <a href="https://wa.me/923465340082" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-whatsapp">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.141-.203-1.219-1.625-1.219-3.094 0-1.469.766-2.188 1.047-2.484.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.328.031.531-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.328-.141.625.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.141.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/></svg>
+                                    <span>WhatsApp</span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">📍</div>
+                            <h4 class="contact-card-title">Location</h4>
+                            <span class="contact-card-data">Temargara, Dir, Pakistan</span>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-card-icon">
+                                <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                            </div>
+                            <h4 class="contact-card-title">GitHub</h4>
+                            <span class="contact-card-data">github.com/developer-musa</span>
+                            <a href="https://github.com/developer-musa" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary contact-github-btn">
+                                <span>GitHub Profile</span>
+                                <span>&rarr;</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Side: Contact Form -->
+                    <div class="contact-form-box">
+                        <h3 class="contact-form-title">Send me a message</h3>
+                        
+                        <form action="#" class="contact-form" id="contact-form" novalidate>
+                            <!-- Form Feedback / Alert Message -->
+                            <div class="form-message" id="form-message" style="display: none;"></div>
+
+                            <div class="form-group">
+                                <label for="contact-name" class="form-label">Your Name</label>
+                                <input 
+                                    type="text" 
+                                    id="contact-name" 
+                                    name="name" 
+                                    class="form-input" 
+                                    placeholder="Enter your full name" 
+                                    required
+                                >
+                                <span class="input-error" id="name-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-email" class="form-label">Your Email</label>
+                                <input 
+                                    type="email" 
+                                    id="contact-email" 
+                                    name="email" 
+                                    class="form-input" 
+                                    placeholder="Enter your email address" 
+                                    required
+                                >
+                                <span class="input-error" id="email-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-subject" class="form-label">Subject</label>
+                                <input 
+                                    type="text" 
+                                    id="contact-subject" 
+                                    name="subject" 
+                                    class="form-input" 
+                                    placeholder="What is this regarding?" 
+                                    required
+                                >
+                                <span class="input-error" id="subject-error"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="contact-project" class="form-label">Message</label>
+                                <textarea 
+                                    id="contact-project" 
+                                    name="message" 
+                                    rows="5" 
+                                    class="form-input form-textarea" 
+                                    placeholder="Write your message here..." 
+                                    required
+                                ></textarea>
+                                <span class="input-error" id="message-error"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit" id="contact-submit">
+                                <span>Send Message</span>
+                                <span class="btn-icon">🚀</span>
+                            </button>
+                        </form>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-container">
+            
+            <!-- Top Footer Area: Brand, Quick Links, and Social -->
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo">
+                        Musa <span>Khan</span>
+                    </a>
+                    <p class="footer-tagline">
+                        Building modern and user-friendly web experiences.
+                    </p>
+                    <ul class="footer-contact-list">
+                        <li><strong>Name:</strong> Musa Khan</li>
+                        <li><strong>Phone:</strong> <a href="tel:+923465340082" class="footer-contact-link">03465340082</a></li>
+                        <li><strong>Location:</strong> Temargara, Dir, Pakistan</li>
+                    </ul>
+                </div>
+
+                <!-- Quick Navigation Links -->
+                <div class="footer-nav">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#skills" class="footer-link">Skills</a></li>
+                        <li><a href="#projects" class="footer-link">Projects</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social & Direct Contact Links -->
+                <div class="footer-social">
+                    <h4 class="footer-heading">Connect With Me</h4>
+                    <div class="social-icons">
+                        <a href="https://github.com/developer-musa" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub: developer-musa">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                        </a>
+                        <a href="https://wa.me/923465340082" target="_blank" rel="noopener noreferrer" class="social-icon-btn social-whatsapp" aria-label="WhatsApp" title="WhatsApp: +92 346 5340082">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.016-1.297-4.984-4.344-5.141-4.547-.141-.203-1.219-1.625-1.219-3.094 0-1.469.766-2.188 1.047-2.484.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.328.031.531-.094.203-.141.328-.297.5-.156.172-.313.391-.453.516-.156.156-.313.328-.141.625.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.344 2.422 1.5.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.672-.141.266.094 1.703.813 2 .953.297.141.484.219.563.344.078.125.078.734-.172 1.438z"/></svg>
+                        </a>
+                        <a href="tel:+923465340082" class="social-icon-btn" aria-label="Call 03465340082" title="Call: 03465340082">
+                            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </a>
+                    </div>
+                    <div class="footer-cta-links">
+                        <a href="https://wa.me/923465340082" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-whatsapp">WhatsApp Me</a>
+                        <a href="https://github.com/developer-musa" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">GitHub Profile</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Bottom Footer Area: Copyright -->
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Musa Khan &bull; Temargara, Dir, Pakistan. All Rights Reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ================= PROJECT PREVIEW MODAL ================= -->
+    <div class="project-modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title" hidden>
+        <div class="project-modal-card">
+            <button type="button" class="project-modal-close" id="project-modal-close" aria-label="Close project preview">&times;</button>
+            <div class="project-modal-media">
+                <img src="" alt="" id="modal-project-img" class="project-modal-img">
+            </div>
+            <div class="project-modal-body">
+                <div class="project-modal-header">
+                    <h3 class="project-modal-title" id="modal-project-title"></h3>
+                    <span class="project-modal-status" id="modal-project-status"></span>
+                </div>
+                <p class="project-modal-desc" id="modal-project-desc"></p>
+                <div class="project-modal-section">
+                    <h4 class="project-modal-label">Key Modules &amp; Features</h4>
+                    <ul class="project-modal-features" id="modal-project-features"></ul>
+                </div>
+                <div class="project-modal-section">
+                    <h4 class="project-modal-label">Technologies Used</h4>
+                    <div class="project-tags" id="modal-project-tags"></div>
+                </div>
+                <p class="project-modal-note" id="modal-project-note"></p>
+                <div class="project-modal-actions" id="modal-project-actions"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= BACK TO TOP BUTTON ================= -->
+    <a href="#home" class="back-to-top" id="back-to-top" aria-label="Back to top" title="Back to top">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </a>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
+</body>
+</html>
