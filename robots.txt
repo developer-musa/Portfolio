@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-ten-topaz-nbgpizl2v4.vercel.app/sitemap.xml
